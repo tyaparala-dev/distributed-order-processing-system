@@ -4,7 +4,7 @@
 Java 25, Spring Boot 4.1.1, Apache Kafka, PostgreSQL, Redis, Docker, GenAI (LLM integration)
 
 ## Goal
-A portfolio project that demonstrates distributed systems alone with practical GenAI integration.
+A portfolio project that demonstrates distributed systems along with practical GenAI integration.
 
 ## Phases 
 - P1 - Foundation
